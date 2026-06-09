@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard AI Detector",
+  "version": "1.0",
+  "description": "Scans live URLs using our FastAPI Machine Learning backend.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
